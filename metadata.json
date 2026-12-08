@@ -1,0 +1,6 @@
+{
+  "name": "NarmadaMitra (नर्मदा मित्र) — Project Narmada",
+  "description": "Civic-tech river conservation and environmental intelligence platform for the Narmada River in Jabalpur, Madhya Pradesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
